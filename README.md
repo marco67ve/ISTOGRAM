@@ -31,8 +31,6 @@ Il programma richiede una serie di **valori numerici** in input e produce due fi
 
 Le colonne 4–19 del `.TXT` riproducono i valori presenti nel `.DAT`, rendendo il secondo file opzionale ma utile per importazioni dirette in fogli di calcolo.
 
-🔗 **[Apri il grafico d’esempio → IS-BAR.TXT](IS-BAR.TXT)**
-
 ---
 
 ## 💡 Dettagli interessanti
