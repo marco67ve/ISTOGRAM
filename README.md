@@ -18,7 +18,7 @@ usa solo testo ASCII, permettendo la visualizzazione di dati numerici anche in a
 
 ## 🖼️ Anteprima
 
-![Esempio di grafico ASCII generato da IS-BAR](screenshot.PNG)
+![Esempio di grafico ASCII generato da IS-BAR]([screenshot.PNG](https://github.com/marco67ve/ISTOGRAM/blob/main/screenshot.png))
 
 ---
 
